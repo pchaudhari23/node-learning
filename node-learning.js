@@ -704,3 +704,56 @@ server.listen(PORT, () => {
 });
 
 // -----------------------------------------------------------------------------------------------------------------------------
+/**
+ * Summary:
+ * Module: File System:
+ * 1. fs.readFile(): Read file content
+ * 2. fs.writeFile(): Write content to file
+ * 3. fs.readdir(): Read directory contents
+ * 4. fs.appendFile(): Append content to file
+ * 5. fs.createReadStream(): Read large files in chunks
+ *
+ * Module: HTTP:
+ * 1. http.createServer(): Create a basic HTTP server
+ * 2. http.get(): Fetch data from a URL
+ * 3. http.request(): Make HTTP requests
+ *
+ * Request/Response handling:
+ * 1. req.method: Get HTTP method
+ * 2. req.url: Get request URL
+ * 3. req.ip: Get client IP address
+ * 4. req.connection.remoteAddress: Get client IP address
+ * 5. req.connection: Access connection information
+ * 6. req.cookies: Access cookies sent by the client
+ * 7. req.on('data'): Handle incoming data
+ * 8. req.on('end'): End of data reception
+ * 9. res.write(): Write response data
+ * 10. res.writeHead(): Set response headers
+ * 11. res.end(): End the response
+ *
+ * Module: HTTPS:
+ * 1. https.get(): Fetch data from a secure URL
+ *
+ * Module: Path:
+ * 1. path.join(): Join path segments
+ *
+ * Module: Process:
+ * 1. process.argv: Access command-line arguments
+ *
+ * Module: Net:
+ * 1. net.createServer(): Create a TCP server
+ *
+ * Module: URL:
+ * 1. url.parse(): Parse a URL into components
+ *
+ * Module: Events:
+ * 1. events.EventEmitter: Create and handle custom events
+ *
+ * Module: Other Packages:
+ * 1. axios: Make HTTP requests
+ * 2. cheerio: Parse HTML content
+ * 3. nodemailer: Send emails
+ * 4. formidable: Handle file uploads
+ * 5. string_decoder.StringDecoder: Decode buffer data to strings
+ * 6. form-data: Handle form data for file uploads
+ */

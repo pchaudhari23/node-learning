@@ -430,3 +430,63 @@ function jwtProtectedRoutes() {
 app.listen(3000, () => {
   console.log("Server is running on port 3000");
 });
+
+// -----------------------------------------------------------------------------------------------------------------------------
+
+/**
+ * Summary:
+ * Request Object:
+ * 1. req.params: Access path parameters
+ * 2. req.query: Access query parameters
+ * 3. req.body: Access POST request body data
+ * 4. req.headers: Access HTTP headers
+ * 5. req.method: Get the HTTP method of the request
+ * 6. req.url: Get the requested URL
+ * 7. req.ip: Get the client's IP address
+ * 8. req.connection: Access connection information
+ * 9. req.cookies: Access cookies sent by the client
+ * 10. req.session: Access session data
+ *
+ * Response Object:
+ * 1. res.send(): Send a response to the client
+ * 2. res.json(): Send a JSON response
+ * 3. res.status(): Set the HTTP status code
+ * 4. res.redirect(): Redirect to another URL
+ * 5. res.set(): Set HTTP headers
+ * 6. res.cookie(): Set cookies
+ * 7. res.clearCookie(): Clear cookies
+ * 8. res.render(): Render a view template
+ * 9. res.download(): Prompt file download
+ * 10. res.end(): End the response
+ * 11. res.type(): Set the Content-Type header
+ *
+ * Middleware:
+ * 1. app.use(): Apply middleware functions
+ * 2. next(): Pass control to the next middleware
+ *
+ * Error Handling:
+ * 1. Error-handling middleware functions
+ * 2. try-catch blocks for async operations
+ * 3. Custom error classes
+ * 4. Logging errors
+ * 5. Sending appropriate HTTP status codes and messages
+ *
+ * Routing:
+ * 1. app.get(): Handle GET requests
+ * 2. app.post(): Handle POST requests
+ * 3. app.put(): Handle PUT requests
+ * 4. app.delete(): Handle DELETE requests
+ *
+ * Static Files:
+ * 1. express.static(): Serve static files from a directory
+ *
+ * Third party libraries:
+ * 1. body-parser: Parse incoming request bodies
+ * 2. express-session: Manage user sessions
+ * 3. mongoose: Connect to MongoDB and define schemas
+ * 4. jsonwebtoken: Implement JWT authentication
+ * 5. multer: Handle file uploads
+ * 6. cors: Enable Cross-Origin Resource Sharing
+ * 7. axios: Make HTTP requests
+ * 8. rate-limit: Implement rate limiting for APIs
+ */
